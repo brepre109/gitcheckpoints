@@ -3,10 +3,14 @@
   "version": "1.0.0",
   "description": "Automatic git snapshots for every pi prompt — with rollback, diff, and pruning",
   "keywords": ["pi-package", "git", "checkpoint", "snapshot", "rollback"],
-  "author": "",
+  "author": "brepre109",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brepre109/gitcheckpoints.git"
+  },
+  "homepage": "https://github.com/brepre109/gitcheckpoints",
   "pi": {
-    "extensions": ["./extensions"],
-    "image": "https://raw.githubusercontent.com/pi-dev/checkpoint-extension/main/screenshot.png"
+    "extensions": ["./extensions"]
   }
 }
